@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: pal-123456789/chronotary@ba421ba598fc85a441a0fc4cc6eaa61fc8b44473
+      - uses: pal-123456789/chronotary@v1.0.0
         with:
-          version: v0.9.0
+          version: v1.0.0
           fail-on: never
